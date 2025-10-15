@@ -1,0 +1,13 @@
+package com.example.CinemaBooking.service;
+
+import com.example.CinemaBooking.model.dto.SeatDto;
+import com.example.CinemaBooking.model.entities.Seat;
+
+import java.util.List;
+
+public interface SeatService {
+
+    List<SeatDto> findSeatByRoom(Long roomId);
+
+    SeatDto findSeatById(Long id);
+}

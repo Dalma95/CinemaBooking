@@ -3,7 +3,13 @@ package com.example.CinemaBooking.service;
 import com.example.CinemaBooking.model.dto.CinemaRoomDto;
 import com.example.CinemaBooking.model.entities.CinemaRoom;
 
+import java.util.List;
+
 public interface CinemaRoomService {
 
-    public CinemaRoom createRoom(CinemaRoomDto cinemaRoomDto);
+    CinemaRoom createRoom(CinemaRoomDto cinemaRoomDto);
+
+    List<CinemaRoom> findAllRooms();
+
+    CinemaRoom findRoomById(Long id);
 }

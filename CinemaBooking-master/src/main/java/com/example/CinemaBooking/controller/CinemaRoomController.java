@@ -14,11 +14,21 @@ import java.util.List;
 public class CinemaRoomController {
 
     @Autowired
-    private CinemaRoomService cinemaRoomService;
+    CinemaRoomService cinemaRoomService;
 
     @PostMapping
     public ResponseEntity<CinemaRoom> createRoom(@RequestBody CinemaRoomDto cinemaRoomDto){
         return ResponseEntity.ok(cinemaRoomService.createRoom(cinemaRoomDto));
+    }
+
+    @GetMapping
+    public ResponseEntity<List<CinemaRoom>> findAllRooms(){
+        return ResponseEntity.ok(cinemaRoomService.findAllRooms());
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<CinemaRoom> findRoomById(@PathVariable Long id){
+        return ResponseEntity.ok(cinemaRoomService.findRoomById(id));
     }
 
     }

@@ -8,6 +8,8 @@ import java.util.List;
 public interface ScreeningService {
 
     public Screening createScreening(ScreeningDto screeningDto);
-    public List<Screening> findAllScreenings();
-    public Screening findScreeningById(Long id);
+
+    public List<ScreeningDto> findAllScreenings();
+
+    public ScreeningDto findScreeningById(Long id);
 }
