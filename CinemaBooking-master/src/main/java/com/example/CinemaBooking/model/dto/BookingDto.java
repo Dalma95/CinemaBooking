@@ -12,9 +12,11 @@ import java.util.Set;
 
 @Data
 public class BookingDto {
-    private User user;
-    private Screening screening;
-    private Set<Seat> seats = new HashSet<>();
-    private BookingStatus status = BookingStatus.ONHOLD;
+
+    private Long id;
+    private Long userId;
+    private Long screeningId;
+    private Set<Long> seatsIds = new HashSet<>();
+    private String status;
     private LocalDateTime createdAt;
 }

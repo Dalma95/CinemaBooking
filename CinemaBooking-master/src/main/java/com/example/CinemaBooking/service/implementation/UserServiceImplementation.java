@@ -39,7 +39,7 @@ public class UserServiceImplementation implements UserService {
         User user = userRepository.findById(id).orElseThrow(() -> new RuntimeException("User not found" + id));
         user.setName(dto.getName());
         user.setEmail(dto.getEmail());
-        return userRepository.save(user)
+        return userRepository.save(user);
     }
 
     @Override

@@ -17,12 +17,13 @@ public class ScreeningController {
     @Autowired
     ScreeningService screeningService;
 
-    @Operation(summary = "Get all movies")
+
     @PostMapping
     public ResponseEntity<Screening> createScreening(@RequestBody ScreeningDto screeningDto){
         return ResponseEntity.ok(screeningService.createScreening(screeningDto));
     }
 
+    @Operation(summary = "Get all movies")
     @GetMapping
     public ResponseEntity<List<ScreeningDto>> findAllScreenings(){
         return ResponseEntity.ok(screeningService.findAllScreenings());
